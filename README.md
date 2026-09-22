@@ -24,19 +24,8 @@ JavaScript | React | Python | Flask | PostgreSQL | C | Java | Streamlit
 ---
 
 ### 📊 Estatísticas GitHub
-<div align="center">
+<<div align="center">
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=RogerGuiSilva&theme=radical&hide_border=true&layout=compact)
-
-<br/>
-
-[![Roger's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph/?username=RogerGuiSilva&bg_color=0D1117&color=84C2C0&line=84C2C0&point=DEDEDE&area=true&hide_border=true&custom_title=Minha%20Jornada%20no%20Codigo)](https://github.com/RogerGuiSilva)
-
-<br/>
-
-
+[![GitHub Streak](https://streak-stats.demolab.com/?user=RogerGuiSilva&theme=radical&hide_border=true)](https://git.io/streak-stats)
 
 </div>
-
-
-
