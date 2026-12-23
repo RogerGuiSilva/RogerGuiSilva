@@ -1,26 +1,175 @@
 <!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112D4E,100:0891B2&height=180&section=header&text=Roger%20Guilherme%20da%20Silva&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20System&descSize=18&descAlignY=62"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112D4E,100:0891B2&height=180&section=header&text=Roger%20Guilherme%20da%20Silva&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer&descSize=18&descAlignY=62"/>
 
-Estudante de ADS · Técnico em Desenvolvimento de Sistemas
+**Estudante de ADS · Técnico em Desenvolvimento de Sistemas**
+
+Desenvolvo APIs, aplicações web e soluções de inteligência artificial aplicadas ao contexto industrial.
 
 <a href="https://www.linkedin.com/in/rogerguisilva/">
   <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=22D3EE"/>
 </a>
 <a href="https://github.com/RogerGuiSilva?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositórios-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+  <img src="https://img.shields.io/badge/Reposit%C3%B3rios-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
 </a>
 
 </div>
 
 ---
 
+<!-- FEATURED PROJECTS -->
+
+## `01` — Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 Classificador de Chamados
+
+<img src="https://img.shields.io/badge/API-Funcional-238636?style=flat-square"/>
+<img src="https://img.shields.io/badge/ML-Experimental-1D4ED8?style=flat-square"/>
+
+API de classificação de chamados por categoria e prioridade, utilizando Machine Learning local e integração híbrida com Gemini.
+
+`Python` `FastAPI` `scikit-learn` `Gemini`
+
+**Diferenciais técnicos**
+
+- Roteamento por confiança e fallback.
+- Feedback humano e retreinamento.
+- Docker, pytest e GitHub Actions.
+
+<sub>Modelos avaliados com dados sintéticos e exemplos manuais.</sub>
+
+<br><br>
+
+<a href="https://github.com/RogerGuiSilva/classificador-chamados">
+  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
+
+<sub>
+<a href="https://github.com/RogerGuiSilva/classificador-chamados/blob/main/reports/benchmark.json">Benchmark</a> ·
+<a href="https://github.com/RogerGuiSilva/classificador-chamados/tree/main/tests">Testes</a> ·
+<a href="https://github.com/RogerGuiSilva/classificador-chamados/actions">CI</a>
+</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ MainTech
+
+<img src="https://img.shields.io/badge/Status-Prot%C3%B3tipo-D97706?style=flat-square"/>
+
+Sistema web de gestão de manutenção industrial, com monitoramento do estado de máquinas e histórico de falhas.
+
+`Flask` `React` `SQLite` `Recharts`
+
+**Diferenciais técnicos**
+
+- API REST e dashboard interativo.
+- Gestão de máquinas e equipamentos.
+- Regras de negócio para status de falhas.
+
+<sub>Aplicação Full-Stack voltada à manutenção industrial.</sub>
+
+<br><br>
+
+<a href="https://github.com/RogerGuiSilva/MainTech">
+  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
+
+<sub>
+<a href="https://github.com/RogerGuiSilva/MainTech/blob/main/README.md">Documentação</a> ·
+<a href="https://github.com/RogerGuiSilva/MainTech/blob/main/Back/app/routes.py">API</a>
+</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎯 ProMatch
+
+<img src="https://img.shields.io/badge/Status-Em_desenvolvimento-D97706?style=flat-square"/>
+
+Plataforma de recrutamento com análise de compatibilidade entre competências de candidatos e requisitos de vagas.
+
+`FastAPI` `SQLAlchemy` `RapidFuzz` `Streamlit`
+
+**Diferenciais técnicos**
+
+- Autenticação JWT e controle de acesso.
+- Matching de competências.
+- Testes de autenticação e privacidade.
+
+<sub>Matching local implementado. Integração com Claude experimental.</sub>
+
+<br><br>
+
+<a href="https://github.com/RogerGuiSilva/ProMatch">
+  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
+
+<sub>
+<a href="https://github.com/RogerGuiSilva/ProMatch/blob/main/backend/app/ai_matching.py">Algoritmo</a> ·
+<a href="https://github.com/RogerGuiSilva/ProMatch/tree/main/backend/tests">Testes</a>
+</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔬 Triagem de Chamados NLP
+
+<img src="https://img.shields.io/badge/Status-Experimental-1D4ED8?style=flat-square"/>
+
+Estudo de agrupamento semântico e classificação de chamados industriais utilizando processamento de linguagem natural.
+
+`Python` `Sentence Transformers` `Streamlit`
+
+**Diferenciais técnicos**
+
+- Embeddings e similaridade semântica.
+- K-Means e classificação supervisionada.
+- Comparação de abordagens e métricas.
+
+<sub>Projeto experimental com análise de resultados e limitações dos modelos.</sub>
+
+<br><br>
+
+<a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp">
+  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
+
+<sub>
+<a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp/blob/main/README.md">Experimentos</a> ·
+<a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp/blob/main/clustering.py">Código</a>
+</sub>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📂 Outros projetos</b></summary>
+
+<br>
+
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [Catálogo de Veículos](https://github.com/RogerGuiSilva/catalogo-veiculos) | CRUD de veículos com arquitetura MVC | PHP, CodeIgniter, MySQL |
+| [BRLanches](https://github.com/RogerGuiSilva/brLanches) | Catálogo de lanches com carrinho | JavaScript, Supabase |
+| [Passat Shrine](https://github.com/RogerGuiSilva/passat-shrine) | Catálogo histórico interativo | React, Vite |
+
+</details>
+
 ---
 
 <!-- TECH STACK -->
 
-## `01` — Tech Stack
+## `02` — Tech Stack
 
 <div align="center">
 
@@ -44,7 +193,7 @@ Estudante de ADS · Técnico em Desenvolvimento de Sistemas
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Ferramentas</b></td>
+    <td align="center"><b>DevOps & Ferramentas</b></td>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions&theme=dark" height="42"/>
     </td>
@@ -58,116 +207,17 @@ Estudante de ADS · Técnico em Desenvolvimento de Sistemas
       <img src="https://img.shields.io/badge/Sentence_Transformers-0D1117?style=flat-square&logo=huggingface&logoColor=FFD21E"/>
     </td>
   </tr>
+  <tr>
+    <td align="center"><b>Testes & ORM</b></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/pytest-0D1117?style=flat-square&logo=pytest&logoColor=22D3EE"/>
+      <img src="https://img.shields.io/badge/SQLAlchemy-0D1117?style=flat-square&logo=sqlalchemy&logoColor=FFFFFF"/>
+      <img src="https://img.shields.io/badge/Pydantic-0D1117?style=flat-square&logo=pydantic&logoColor=E92063"/>
+    </td>
+  </tr>
 </table>
-
 
 </div>
-
----
-
-<!-- FEATURED PROJECTS -->
-
-## `02` — Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 Classificador de Chamados
-
-<img src="https://img.shields.io/badge/API-Funcional-238636?style=flat-square"/>
-<img src="https://img.shields.io/badge/ML-Experimental-1D4ED8?style=flat-square"/>
-
-Classificação de chamados por categoria e prioridade, com modelo local e integração híbrida com Gemini.
-
-`Python` `FastAPI` `scikit-learn`
-
-<sub>Testes automatizados, Docker e CI. Modelos treinados com dados sintéticos.</sub>
-
-<br>
-
-<a href="https://github.com/RogerGuiSilva/classificador-chamados">
-  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ MainTech
-
-<img src="https://img.shields.io/badge/Status-Protótipo-D97706?style=flat-square"/>
-
-Gestão de manutenção industrial, cadastro de equipamentos, registro de falhas e acompanhamento de máquinas.
-
-`Flask` `React` `SQLite`
-
-<sub>Aplicação de conceitos de desenvolvimento ao contexto industrial.</sub>
-
-<br>
-
-<a href="https://github.com/RogerGuiSilva/MainTech">
-  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🎯 ProMatch
-
-<img src="https://img.shields.io/badge/Status-Em_desenvolvimento-D97706?style=flat-square"/>
-
-Aplicação de recrutamento com análise de compatibilidade entre competências e requisitos de vagas.
-
-`FastAPI` `SQLAlchemy` `RapidFuzz`
-
-<sub>Matching local implementado. Integração opcional com Claude ainda experimental.</sub>
-
-<br>
-
-<a href="https://github.com/RogerGuiSilva/ProMatch">
-  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🔬 Triagem de Chamados NLP
-
-<img src="https://img.shields.io/badge/Status-Experimental-1D4ED8?style=flat-square"/>
-
-Estudo de agrupamento semântico e classificação de chamados utilizando processamento de linguagem natural.
-
-`Python` `NLP` `Streamlit`
-
-<sub>Embeddings, clustering e classificação supervisionada.</sub>
-
-<br>
-
-<a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp">
-  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>📂 Outros projetos</b></summary>
-
-<br>
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [Catálogo de Veículos](https://github.com/RogerGuiSilva/catalogo-veiculos) | CRUD de veículos | PHP, CodeIgniter, MySQL |
-| [BRLanches](https://github.com/RogerGuiSilva/brLanches) | Catálogo de lanches | JavaScript, Supabase |
-| [Passat Shrine](https://github.com/RogerGuiSilva/passat-shrine) | Catálogo histórico interativo | React, Vite |
-| [RGSCARS](https://github.com/RogerGuiSilva/RGSCARS) | Demonstração de loja virtual | HTML, CSS, JS |
-| [Teste da Espiral](https://github.com/RogerGuiSilva/Teste-da-Espiral) | Jogo interativo | JavaScript, Canvas |
-
-</details>
 
 ---
 
@@ -186,3 +236,6 @@ Estudo de agrupamento semântico e classificação de chamados utilizando proces
 
 </div>
 
+<!-- FOOTER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112D4E,100:0891B2&height=100&section=footer"/>
