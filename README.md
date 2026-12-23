@@ -1,113 +1,188 @@
+<!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00B4D8&height=190&section=header&text=Roger%20Guilherme%20da%20Silva&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Roger Guilherme da Silva"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112D4E,100:0891B2&height=180&section=header&text=Roger%20Guilherme%20da%20Silva&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20System&descSize=18&descAlignY=62"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=00B4D8&center=true&vCenter=true&width=600&lines=Desenvolvimento+de+Software;Back-end+%7C+Full-Stack+%7C+IA;Python+%7C+FastAPI+%7C+React" alt="Desenvolvimento de Software"/>
-
-<br><br>
-
-**Técnico em Desenvolvimento de Sistemas | ETEC**
-
-**Graduando em Análise e Desenvolvimento de Sistemas | IFSP**
-
-<br>
+Estudante de ADS · Técnico em Desenvolvimento de Sistemas
 
 <a href="https://www.linkedin.com/in/rogerguisilva/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=22D3EE"/>
 </a>
-
-<img src="https://img.shields.io/badge/Disponível_para_estágio-00897B?style=for-the-badge" alt="Disponível para estágio"/>
+<a href="https://github.com/RogerGuiSilva?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositórios-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
-
-Desenvolvo aplicações web, APIs REST e sistemas com integração de Inteligência Artificial.
-
-Tenho experiência em projetos Full Stack, modelagem de bancos de dados, Machine Learning, testes automatizados e integração contínua.
-
-Atualmente, busco uma oportunidade de **estágio em Desenvolvimento de Software**.
-
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+<!-- TECH STACK -->
+
+## `01` — Tech Stack
 
 <div align="center">
 
-### Linguagens
+<table>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=python,fastapi,flask&theme=dark" height="42"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=js,react,html,css&theme=dark" height="42"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Banco de Dados</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=sqlite,supabase,mysql&theme=dark" height="42"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Ferramentas</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions&theme=dark" height="42"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>IA & Dados</b></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/scikit--learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=F7931E"/>
+      <img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=FFFFFF"/>
+      <img src="https://img.shields.io/badge/Streamlit-0D1117?style=flat-square&logo=streamlit&logoColor=FF4B4B"/>
+      <img src="https://img.shields.io/badge/Sentence_Transformers-0D1117?style=flat-square&logo=huggingface&logoColor=FFD21E"/>
+    </td>
+  </tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=python,js,java,c,php" alt="Python, JavaScript, Java, C e PHP"/>
-
-### Back-end e Banco de Dados
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,postgres,sqlite,mongodb" alt="FastAPI, Flask, Node.js, PostgreSQL, SQLite e MongoDB"/>
-
-### Front-end
-
-<img src="https://skillicons.dev/icons?i=react,html,css" alt="React, HTML e CSS"/>
-
-### Ferramentas e DevOps
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,vscode" alt="Git, GitHub, Docker, GitHub Actions e VS Code"/>
-
-### Inteligência Artificial e Dados
-
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 </div>
 
 ---
 
-## 🚀 Projetos em Destaque
+<!-- FEATURED PROJECTS -->
 
-### 🤖 [Classificador Inteligente de Chamados](https://github.com/RogerGuiSilva/classificador-chamados)
+## `02` — Featured Projects
 
-API de classificação de chamados industriais com arquitetura híbrida de Machine Learning e IA Generativa, retreinamento com feedback humano, testes automatizados e integração contínua.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Python` `FastAPI` `Scikit-learn` `Gemini` `Streamlit` `Docker` `Pytest`
+### 🧠 Classificador de Chamados
 
-### ⚙️ [MainTech](https://github.com/RogerGuiSilva/MainTech)
+<img src="https://img.shields.io/badge/API-Funcional-238636?style=flat-square"/>
+<img src="https://img.shields.io/badge/ML-Experimental-1D4ED8?style=flat-square"/>
 
-Sistema Full Stack de gestão de manutenção industrial com gerenciamento de equipamentos, controle de falhas e dashboard de indicadores operacionais.
+Classificação de chamados por categoria e prioridade, com modelo local e integração híbrida com Gemini.
 
-`React` `JavaScript` `Python` `Flask` `SQLite` `Recharts`
+`Python` `FastAPI` `scikit-learn`
 
-### 🎯 [ProMatch](https://github.com/RogerGuiSilva/ProMatch)
-
-Plataforma de recrutamento com análise de compatibilidade entre candidatos e vagas, autenticação JWT e matching semântico com Inteligência Artificial.
-
-`Python` `FastAPI` `SQLAlchemy` `JWT` `Claude` `Streamlit`
+<sub>Testes automatizados, Docker e CI. Modelos treinados com dados sintéticos.</sub>
 
 <br>
 
-<div align="center">
-
-<a href="https://github.com/RogerGuiSilva?tab=repositories">
-  <img src="https://img.shields.io/badge/Ver_todos_os_repositórios-0D1117?style=for-the-badge&logo=github&logoColor=00B4D8" alt="Ver todos os repositórios"/>
+<a href="https://github.com/RogerGuiSilva/classificador-chamados">
+  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
 </a>
 
-</div>
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ MainTech
+
+<img src="https://img.shields.io/badge/Status-Protótipo-D97706?style=flat-square"/>
+
+Gestão de manutenção industrial, cadastro de equipamentos, registro de falhas e acompanhamento de máquinas.
+
+`Flask` `React` `SQLite`
+
+<sub>Aplicação de conceitos de desenvolvimento ao contexto industrial.</sub>
+
+<br>
+
+<a href="https://github.com/RogerGuiSilva/MainTech">
+  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎯 ProMatch
+
+<img src="https://img.shields.io/badge/Status-Em_desenvolvimento-D97706?style=flat-square"/>
+
+Aplicação de recrutamento com análise de compatibilidade entre competências e requisitos de vagas.
+
+`FastAPI` `SQLAlchemy` `RapidFuzz`
+
+<sub>Matching local implementado. Integração opcional com Claude ainda experimental.</sub>
+
+<br>
+
+<a href="https://github.com/RogerGuiSilva/ProMatch">
+  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔬 Triagem de Chamados NLP
+
+<img src="https://img.shields.io/badge/Status-Experimental-1D4ED8?style=flat-square"/>
+
+Estudo de agrupamento semântico e classificação de chamados utilizando processamento de linguagem natural.
+
+`Python` `NLP` `Streamlit`
+
+<sub>Embeddings, clustering e classificação supervisionada.</sub>
+
+<br>
+
+<a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp">
+  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📂 Outros projetos</b></summary>
+
+<br>
+
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [Catálogo de Veículos](https://github.com/RogerGuiSilva/catalogo-veiculos) | CRUD de veículos | PHP, CodeIgniter, MySQL |
+| [BRLanches](https://github.com/RogerGuiSilva/brLanches) | Catálogo de lanches | JavaScript, Supabase |
+| [Passat Shrine](https://github.com/RogerGuiSilva/passat-shrine) | Catálogo histórico interativo | React, Vite |
+| [RGSCARS](https://github.com/RogerGuiSilva/RGSCARS) | Demonstração de loja virtual | HTML, CSS, JS |
+| [Teste da Espiral](https://github.com/RogerGuiSilva/Teste-da-Espiral) | Jogo interativo | JavaScript, Canvas |
+
+</details>
 
 ---
 
-## 📊 GitHub Analytics
+<!-- GITHUB ANALYTICS -->
+
+## `03` — GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RogerGuiSilva&theme=github_dark" alt="GitHub Stats"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RogerGuiSilva&theme=github_dark" alt="Linguagens mais utilizadas"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RogerGuiSilva&theme=github_dark" alt="GitHub Stats"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RogerGuiSilva&theme=github_dark" alt="Top Languages"/>
 
-<br><br>
+<br>
 
-<img width="65%" src="https://streak-stats.demolab.com/?user=RogerGuiSilva&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8" alt="GitHub Streak"/>
-
-<br><br>
-
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RogerGuiSilva&bg_color=0D1117&color=00B4D8&line=00B4D8&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de contribuições"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=RogerGuiSilva&hide_border=true&background=0D1117&stroke=1E293B&ring=22D3EE&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B" alt="GitHub Streak"/>
 
 </div>
+
