@@ -29,7 +29,7 @@ Desenvolvo APIs, aplicações web e soluções de inteligência artificial aplic
 ### 🧠 Classificador de Chamados
 
 <img src="https://img.shields.io/badge/API-Funcional-238636?style=flat-square"/>
-<img src="https://img.shields.io/badge/ML-Experimental-1D4ED8?style=flat-square"/>
+<img src="https://img.shields.io/badge/CI-Passing-238636?style=flat-square"/>
 
 API de classificação de chamados por categoria e prioridade, utilizando Machine Learning local e integração híbrida com Gemini.
 
@@ -60,7 +60,8 @@ API de classificação de chamados por categoria e prioridade, utilizando Machin
 
 ### ⚙️ MainTech
 
-<img src="https://img.shields.io/badge/Status-Prot%C3%B3tipo-D97706?style=flat-square"/>
+<img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-238636?style=flat-square"/>
+<img src="https://img.shields.io/badge/CI-Passing-238636?style=flat-square"/>
 
 Sistema web de gestão de manutenção industrial, com monitoramento do estado de máquinas e histórico de falhas.
 
@@ -68,9 +69,9 @@ Sistema web de gestão de manutenção industrial, com monitoramento do estado d
 
 **Diferenciais técnicos**
 
-- API REST e dashboard interativo.
-- Gestão de máquinas e equipamentos.
+- API REST com validação e erros em JSON.
 - Regras de negócio para status de falhas.
+- 24 testes (pytest), lint/build e GitHub Actions.
 
 <sub>Aplicação Full-Stack voltada à manutenção industrial.</sub>
 
@@ -82,7 +83,8 @@ Sistema web de gestão de manutenção industrial, com monitoramento do estado d
 
 <sub>
 <a href="https://github.com/RogerGuiSilva/MainTech/blob/main/README.md">Documentação</a> ·
-<a href="https://github.com/RogerGuiSilva/MainTech/blob/main/Back/app/routes.py">API</a>
+<a href="https://github.com/RogerGuiSilva/MainTech/tree/main/Back/tests">Testes</a> ·
+<a href="https://github.com/RogerGuiSilva/MainTech/actions">CI</a>
 </sub>
 
 </td>
@@ -93,7 +95,8 @@ Sistema web de gestão de manutenção industrial, com monitoramento do estado d
 
 ### 🎯 ProMatch
 
-<img src="https://img.shields.io/badge/Status-Em_desenvolvimento-D97706?style=flat-square"/>
+<img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-238636?style=flat-square"/>
+<img src="https://img.shields.io/badge/CI-Passing-238636?style=flat-square"/>
 
 Plataforma de recrutamento com análise de compatibilidade entre competências de candidatos e requisitos de vagas.
 
@@ -102,8 +105,8 @@ Plataforma de recrutamento com análise de compatibilidade entre competências d
 **Diferenciais técnicos**
 
 - Autenticação JWT e controle de acesso.
-- Matching de competências.
-- Testes de autenticação e privacidade.
+- Matching de competências com RapidFuzz.
+- Testes automatizados e GitHub Actions.
 
 <sub>Matching local implementado. Integração com Claude experimental.</sub>
 
@@ -115,7 +118,8 @@ Plataforma de recrutamento com análise de compatibilidade entre competências d
 
 <sub>
 <a href="https://github.com/RogerGuiSilva/ProMatch/blob/main/backend/app/ai_matching.py">Algoritmo</a> ·
-<a href="https://github.com/RogerGuiSilva/ProMatch/tree/main/backend/tests">Testes</a>
+<a href="https://github.com/RogerGuiSilva/ProMatch/tree/main/backend/tests">Testes</a> ·
+<a href="https://github.com/RogerGuiSilva/ProMatch/actions">CI</a>
 </sub>
 
 </td>
@@ -123,19 +127,20 @@ Plataforma de recrutamento com análise de compatibilidade entre competências d
 
 ### 🔬 Triagem de Chamados NLP
 
-<img src="https://img.shields.io/badge/Status-Experimental-1D4ED8?style=flat-square"/>
+<img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-238636?style=flat-square"/>
+<img src="https://img.shields.io/badge/CI-Passing-238636?style=flat-square"/>
 
-Estudo de agrupamento semântico e classificação de chamados industriais utilizando processamento de linguagem natural.
+Agrupamento semântico e roteamento de chamados industriais com clustering, zero-shot multi-protótipos e LogisticRegression.
 
-`Python` `Sentence Transformers` `Streamlit`
+`Python` `Sentence Transformers` `scikit-learn` `Streamlit`
 
 **Diferenciais técnicos**
 
-- Embeddings e similaridade semântica.
-- K-Means e classificação supervisionada.
-- Comparação de abordagens e métricas.
+- Embeddings `e5-small` e confiança calibrada.
+- Benchmark em teste cego (`v4`: 72% acurácia).
+- Testes unitários com mocks e GitHub Actions.
 
-<sub>Projeto experimental com análise de resultados e limitações dos modelos.</sub>
+<sub>Inclui análise honesta de overfitting e limitações dos modelos.</sub>
 
 <br><br>
 
@@ -145,7 +150,8 @@ Estudo de agrupamento semântico e classificação de chamados industriais utili
 
 <sub>
 <a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp/blob/main/README.md">Experimentos</a> ·
-<a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp/blob/main/clustering.py">Código</a>
+<a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp/tree/main/tests">Testes</a> ·
+<a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp/actions">CI</a>
 </sub>
 
 </td>
