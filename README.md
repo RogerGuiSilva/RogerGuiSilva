@@ -29,19 +29,19 @@ Desenvolvo APIs, aplicações web e soluções de inteligência artificial aplic
 ### 🧠 Classificador de Chamados
 
 <img src="https://img.shields.io/badge/API-Funcional-238636?style=flat-square"/>
-<img src="https://img.shields.io/badge/CI-Passing-238636?style=flat-square"/>
+<a href="https://github.com/RogerGuiSilva/classificador-chamados/actions/workflows/tests.yml"><img src="https://github.com/RogerGuiSilva/classificador-chamados/actions/workflows/tests.yml/badge.svg?branch=main" alt="CI Classificador de Chamados"/></a>
 
-API de classificação de chamados por categoria e prioridade, utilizando Machine Learning local e integração híbrida com Gemini.
+Motor híbrido de classificação de chamados com ML local, regras, revisão humana e integração opcional com Gemini.
 
-`Python` `FastAPI` `scikit-learn` `Gemini`
+`FastAPI` `Streamlit` `scikit-learn` `SQLite` `Docker`
 
 **Diferenciais técnicos**
 
-- Roteamento por confiança e fallback.
-- Feedback humano e retreinamento.
+- 207 testes aprovados localmente e CI aprovada.
+- Roteamento por confiança, fallback e revisão humana.
 - Docker, pytest e GitHub Actions.
 
-<sub>Modelos avaliados com dados sintéticos e exemplos manuais.</sub>
+<sub>Dataset sintético e limitações experimentais documentadas. Commit `818bc18`.</sub>
 
 <br><br>
 
@@ -52,63 +52,28 @@ API de classificação de chamados por categoria e prioridade, utilizando Machin
 <sub>
 <a href="https://github.com/RogerGuiSilva/classificador-chamados/blob/main/reports/benchmark.json">Benchmark</a> ·
 <a href="https://github.com/RogerGuiSilva/classificador-chamados/tree/main/tests">Testes</a> ·
-<a href="https://github.com/RogerGuiSilva/classificador-chamados/actions">CI</a>
+<a href="https://github.com/RogerGuiSilva/classificador-chamados/actions/runs/52548000710">CI</a>
 </sub>
 
 </td>
-<td width="50%" valign="top">
-
-### ⚙️ MainTech
-
-<img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-238636?style=flat-square"/>
-<img src="https://img.shields.io/badge/CI-Passing-238636?style=flat-square"/>
-
-Sistema web de gestão de manutenção industrial, com monitoramento do estado de máquinas e histórico de falhas.
-
-`Flask` `React` `SQLite` `Recharts`
-
-**Diferenciais técnicos**
-
-- API REST com validação e erros em JSON.
-- Regras de negócio para status de falhas.
-- 24 testes (pytest), lint/build e GitHub Actions.
-
-<sub>Aplicação Full-Stack voltada à manutenção industrial.</sub>
-
-<br><br>
-
-<a href="https://github.com/RogerGuiSilva/MainTech">
-  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
-</a>
-
-<sub>
-<a href="https://github.com/RogerGuiSilva/MainTech/blob/main/README.md">Documentação</a> ·
-<a href="https://github.com/RogerGuiSilva/MainTech/tree/main/Back/tests">Testes</a> ·
-<a href="https://github.com/RogerGuiSilva/MainTech/actions">CI</a>
-</sub>
-
-</td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 ### 🎯 ProMatch
 
 <img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-238636?style=flat-square"/>
-<img src="https://img.shields.io/badge/CI-Passing-238636?style=flat-square"/>
+<a href="https://github.com/RogerGuiSilva/ProMatch/actions/workflows/ci.yml"><img src="https://github.com/RogerGuiSilva/ProMatch/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI ProMatch"/></a>
 
-Plataforma de recrutamento com análise de compatibilidade entre competências de candidatos e requisitos de vagas.
+Plataforma de recrutamento com matching local de competências, autenticação JWT, privacidade e integridade transacional.
 
-`FastAPI` `SQLAlchemy` `RapidFuzz` `Streamlit`
+`FastAPI` `Streamlit` `SQLAlchemy` `RapidFuzz` `SQLite`
 
 **Diferenciais técnicos**
 
-- Autenticação JWT e controle de acesso.
-- Matching de competências com RapidFuzz.
-- Testes automatizados e GitHub Actions.
+- 124 testes aprovados localmente e CI aprovada.
+- 14 cenários fictícios de avaliação controlada.
+- Claude opcional, testado com mocks.
 
-<sub>Matching local implementado. Integração com Claude experimental.</sub>
+<sub>Matching local implementado. Commit `57df300`.</sub>
 
 <br><br>
 
@@ -119,7 +84,42 @@ Plataforma de recrutamento com análise de compatibilidade entre competências d
 <sub>
 <a href="https://github.com/RogerGuiSilva/ProMatch/blob/main/backend/app/ai_matching.py">Algoritmo</a> ·
 <a href="https://github.com/RogerGuiSilva/ProMatch/tree/main/backend/tests">Testes</a> ·
-<a href="https://github.com/RogerGuiSilva/ProMatch/actions">CI</a>
+<a href="https://github.com/RogerGuiSilva/ProMatch/actions/runs/52869929903">CI</a>
+</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ MainTech
+
+<img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-238636?style=flat-square"/>
+<a href="https://github.com/RogerGuiSilva/MainTech/actions/workflows/ci.yml"><img src="https://github.com/RogerGuiSilva/MainTech/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI MainTech"/></a>
+
+Sistema web de gestão de manutenção industrial com máquina de estados consistente entre `PUT` e `PATCH`.
+
+`Flask` `React` `Vite` `SQLite` `Recharts`
+
+**Diferenciais técnicos**
+
+- 42 testes de backend aprovados localmente (pytest).
+- ESLint, build React e CI aprovados.
+- API destinada ao uso local, sem autenticação.
+
+<sub>Sem testes funcionais de frontend. Commit `d343689`.</sub>
+
+<br><br>
+
+<a href="https://github.com/RogerGuiSilva/MainTech">
+  <img src="https://img.shields.io/badge/Ver_projeto-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
+
+<sub>
+<a href="https://github.com/RogerGuiSilva/MainTech/blob/main/README.md">Documentação</a> ·
+<a href="https://github.com/RogerGuiSilva/MainTech/tree/main/Back/tests">Testes</a> ·
+<a href="https://github.com/RogerGuiSilva/MainTech/actions/runs/52552788795">CI</a>
 </sub>
 
 </td>
@@ -127,20 +127,20 @@ Plataforma de recrutamento com análise de compatibilidade entre competências d
 
 ### 🔬 Triagem de Chamados NLP
 
-<img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-238636?style=flat-square"/>
-<img src="https://img.shields.io/badge/CI-Passing-238636?style=flat-square"/>
+<img src="https://img.shields.io/badge/Status-Experimental-1f6feb?style=flat-square"/>
+<a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp/actions/workflows/ci.yml"><img src="https://github.com/RogerGuiSilva/triagem-chamados-nlp/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI Triagem de Chamados NLP"/></a>
 
-Agrupamento semântico e roteamento de chamados industriais com clustering, zero-shot multi-protótipos e LogisticRegression.
+Clustering, classificação zero-shot por múltiplos protótipos e classificação supervisionada para triagem de chamados.
 
-`Python` `Sentence Transformers` `scikit-learn` `Streamlit`
+`Sentence Transformers` `E5` `MiniLM` `scikit-learn` `Streamlit`
 
 **Diferenciais técnicos**
 
-- Embeddings `e5-small` e confiança calibrada.
-- Benchmark em teste cego (`v4`: 72% acurácia).
-- Testes unitários com mocks e GitHub Actions.
+- 12 testes determinísticos aprovados localmente.
+- CI aprovada com GitHub Actions.
+- Limitações e ausência do dataset v4 documentadas.
 
-<sub>Inclui análise honesta de overfitting e limitações dos modelos.</sub>
+<sub>Sem dataset v4 e scripts originais para reprodução histórica. Commit `977c72f`.</sub>
 
 <br><br>
 
@@ -151,7 +151,7 @@ Agrupamento semântico e roteamento de chamados industriais com clustering, zero
 <sub>
 <a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp/blob/main/README.md">Experimentos</a> ·
 <a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp/tree/main/tests">Testes</a> ·
-<a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp/actions">CI</a>
+<a href="https://github.com/RogerGuiSilva/triagem-chamados-nlp/actions/runs/52875631211">CI</a>
 </sub>
 
 </td>
